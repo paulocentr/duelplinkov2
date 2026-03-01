@@ -1,7 +1,7 @@
 # Multiplier Table Provenance and Payout Verification
 
 **Audit:** Duel.com Plinko\
-**Version:** 3.0\
+**Version:** 1.0\
 **Date:** February 2026\
 **Auditor:** [ProvablyFair.org](https://www.provablyfair.org)
 

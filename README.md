@@ -4,7 +4,7 @@
 **Date:** February 2026\
 **Game:** Plinko\
 **Platform:** [Duel.com](https://duel.com)\
-**Audit Version:** 3.0\
+**Audit Version:** 1.0\
 **Dataset SHA-256:** `8382e45f8cdf4d439a8866669d15e6f4be543f4b926fb64c67e09d9da7d6b2db`
 
 ---

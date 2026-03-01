@@ -1,6 +1,6 @@
 # Executive Summary
 
-**Audit Version:** 3.0\
+**Audit Version:** 1.0\
 **Platform:** Duel.com\
 **Game:** Plinko\
 **Date:** February 2026\
